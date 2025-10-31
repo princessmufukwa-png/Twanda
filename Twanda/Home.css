@@ -1,0 +1,280 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Rubik Dirt', cursive;
+    margin: 0;
+    background-color: black;
+    color: azure;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+header {
+    display: flex;
+    background-color: #000;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 0 25px #b55b07;
+    padding: 10px 30px;
+    position: sticky;
+}
+
+header h1 {
+    color: #ff7b00;
+    letter-spacing: 2px;
+    font-size: 3rem;
+    text-shadow: 0 0 40px #ff922c;
+    font-weight: 500;
+}
+
+nav a {
+    text-decoration: none;
+    margin-bottom: 25px;
+    color: azure;
+    margin-left: 20px;
+    transition: color 0.05s ease;
+}
+
+nav a.active {
+    color: #ff7b00;
+    box-shadow: 0 0 25px #ff7b00;
+}
+
+nav a:hover {
+    color: #ff7b00;
+    text-shadow: 0 0 10px #ff7b00;
+}
+
+.page1 {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+main h1 {
+    color: #ff7b00;
+    font-weight: 400;
+}
+
+.button a {
+    text-decoration: none;
+    color: #ff7b00;
+    display: inline-block;
+    border: 3px solid #ff7b00;
+    transition: all 0.4s ease;
+    border-radius: 30px;
+    margin: 10px;
+    padding: 10px 25px;
+}
+
+.button a:hover {
+    background-color: #ff7b00;
+    color: black;
+    box-shadow: 0 0 15px #b55b07;
+}
+
+.boxtext {
+    font-family: 'Karla', sans-serif;
+    text-align: center;
+    padding: 50px 40px;
+    letter-spacing: 1px;
+}
+
+.boxtext h2 {
+  font-family: 'Rubik Dirt', cursive;
+  color: #ff7b00;
+  margin-bottom: 50px;
+  text-shadow: 0 0 10px #ff7b00;
+  font-size: 2.2rem;
+  font-weight: 400;
+}
+
+.grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+   gap: 35px;
+   max-width: 1000px;
+   margin: 0 auto;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #222;
+  border-radius: 15px;
+  padding: 5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px #484848;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  opacity: 0.85;
+  transition: opacity 0.3s ease, transform 0.4s ease;
+}
+
+.card h3 {
+    color: #ff7b00;
+    text-shadow: 0 0 8px #ff7b00;
+    font-family: 'Karla', sans-serif;
+    font-size: 1.3rem;
+}
+
+.card p {
+    font-family: 'Karla', sans-serif;
+    letter-spacing: 0.5px;
+    font-size: 1rem;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #ff7b00;
+}
+
+.card:hover img {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+  color: #a0a0a0;
+  border-top: 1px solid #222;
+  margin-top: 60px;
+}
+
+#stores {
+    font-family: 'Karla', sans-serif;
+    padding: 40px;
+    background-color: #000;
+}
+
+.hh {
+    font-family: 'Rubik Dirt', sans-serif;
+    font-size: 2.2rem;
+    text-shadow: 0 0 10px #ff7b00;
+}
+
+.grid1 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.hero1 {
+    text-align: center;
+}
+
+.hero1 h2 {
+    color: #ff7b00;
+    font-size: 2rem;
+    font-weight: 400;
+    text-shadow: 0 0 50px #ff7b00;
+    letter-spacing: 1px;
+    font-family: 'Rubik Dirt', sans-serif;
+}
+
+.hero1 .images {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  justify-items: center;
+  width: 100%;
+  margin: 5px 5px;
+}
+
+.hero1 .images a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #ff7b00;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #222;
+    border-radius: 15px;
+    padding: 5px;
+    box-shadow: 0 0 15px #484848;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.hero1 .images a img {
+  width: 100%;
+  max-width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: opacity 0.3s ease, transform 0.4s ease;
+}
+
+.hero1 .images a p {
+    margin-top: 8px;
+    font-size: 1.3rem;
+    text-align: center;
+    font-family: 'Karla', sans-serif;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.hero1 .images a:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #ff7b00;
+}
+
+.hero1 .images a:hover img {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+#who {
+    font-family: 'Karla', sans-serif;
+    text-align: center;
+    padding: 50px 120px;
+    letter-spacing: 1px;
+}
+
+#who h1 {
+    font-family: 'Rubik Dirt', sans-serif;
+    font-weight: 200;
+    color: #ff7b00;
+    text-shadow: 0 0 10px #ff7b00;
+}
+
+#who h2 {
+    font-family: 'Rubik Dirt', sans-serif;
+    font-weight: 200;
+    color: #ff7b00;
+    text-shadow: 0 0 10px #ff7b00;
+    padding-top: 30px;
+}
+
+.tw:hover {
+    box-shadow: 0 0 20px rgba(255, 140, 0, 0.7); 
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.vision:hover {
+    box-shadow: 0 0 20px rgba(255, 140, 0, 0.7); 
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.mission:hover {
+    box-shadow: 0 0 20px rgba(255, 140, 0, 0.7); 
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+
+
+
+
+
+
+
